@@ -62,6 +62,6 @@ dependencies {
     // ADB inalámbrico desde el propio teléfono (emparejar + conectar + shell)
     implementation("com.github.MuntashirAkon:libadb-android:3.1.1")
     implementation("org.conscrypt:conscrypt-android:2.5.3")
-    // Certificado X.509 del cliente ADB
-    implementation("org.bouncycastle:bcpkix-jdk18on:1.79")
+    // Certificado X.509 del cliente ADB (misma variante de BouncyCastle que usa libadb)
+    implementation("org.bouncycastle:bcpkix-jdk15to18:1.81")
 }
